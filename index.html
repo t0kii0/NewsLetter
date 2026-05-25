@@ -48,11 +48,37 @@
     placeholder="¿Qué prenda o accesorio te gustaría ver en Baúl de Pandora?"
   ></textarea>
 
+   <select id="fuente" required>
+
+    <option value="">
+      ¿Como encontraste El Baúl de Pandora?
+    </option>
+
+    <option value="Instagram">
+      Instagram
+    </option>
+
+    <option value="Google">
+      Google
+    </option>
+
+    <option value="Recomendación">
+      Recomendación
+    </option>
+
+    <option value="Otro">
+      Otro
+    </option>
+
+  </select>
+
   <button type="submit">
     Suscribirse
   </button>
 
 </form>
+
+<p id="mensaje-envio"></p>
 
 <p id="mensaje-salida">
   Todos los derechos reservados.
@@ -61,7 +87,28 @@
 
   </div>
 
-  <script src="script.js"></script>
+  
+
+  <div id="popup" class="popup">
+
+  <div class="popup-content">
+
+    <h2>✨ Bienvenido al Club El Baúl ✨</h2>
+
+    <p>
+      Gracias por suscribirte al Newsletter.
+      Pronto recibirás novedades, drops y ofertas exclusivas.
+    </p>
+
+    <button id="cerrar-popup">
+      Cerrar
+    </button>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
 
 </body>
 
